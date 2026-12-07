@@ -1,0 +1,107 @@
+﻿Figura,Fase,Descripción,Archivo original,Ruta
+1,Topología completa de NexoRed,"Vista general de Santo Domingo, Santiago y La Romana en PNETLab",image(20261207-000121).webp,evidencias/01-topologia-completa/001-topologia-completa.webp
+2,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-144732).png,evidencias/02-laboratorio/002-image(20261204-144732).png
+3,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-144744).png,evidencias/02-laboratorio/003-image(20261204-144744).png
+4,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-145615).webp,evidencias/02-laboratorio/004-image(20261204-145615).webp
+5,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-150608).webp,evidencias/02-laboratorio/005-image(20261204-150608).webp
+6,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-150841).webp,evidencias/02-laboratorio/006-image(20261204-150841).webp
+7,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-150956).webp,evidencias/02-laboratorio/007-image(20261204-150956).webp
+8,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-151015).webp,evidencias/02-laboratorio/008-image(20261204-151015).webp
+9,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-151216).webp,evidencias/02-laboratorio/009-image(20261204-151216).webp
+10,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-151233).webp,evidencias/02-laboratorio/010-image(20261204-151233).webp
+11,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-151321).webp,evidencias/02-laboratorio/011-image(20261204-151321).webp
+12,Preparación de imágenes IOS y capacidades del simulador,Preparación de imágenes IOS y capacidades del simulador,image(20261204-151424).webp,evidencias/02-laboratorio/012-image(20261204-151424).webp
+13,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-153002).webp,evidencias/03-topologia/013-image(20261204-153002).webp
+14,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-153117).webp,evidencias/03-topologia/014-image(20261204-153117).webp
+15,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-153328).webp,evidencias/03-topologia/015-image(20261204-153328).webp
+16,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-153519).webp,evidencias/03-topologia/016-image(20261204-153519).webp
+17,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-154215).webp,evidencias/03-topologia/017-image(20261204-154215).webp
+18,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-155517).webp,evidencias/03-topologia/018-image(20261204-155517).webp
+19,Construcción de la topología física en PNETLab,Construcción de la topología física en PNETLab,image(20261204-155910).webp,evidencias/03-topologia/019-image(20261204-155910).webp
+20,Construcción de la topología física en PNETLab,Topología de las tres sedes con clientes,image(20261204-160519).webp,evidencias/03-topologia/020-image(20261204-160519).webp
+21,Construcción de la topología física en PNETLab,Topología física ampliada,image(20261204-160719).webp,evidencias/03-topologia/021-image(20261204-160719).webp
+22,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-161216).webp,evidencias/04-hq-inicial/022-image(20261204-161216).webp
+23,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-161230).webp,evidencias/04-hq-inicial/023-image(20261204-161230).webp
+24,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-161454).webp,evidencias/04-hq-inicial/024-image(20261204-161454).webp
+25,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",LACP Po1 en DSW2-HQ,image(20261204-162216).webp,evidencias/04-hq-inicial/025-image(20261204-162216).webp
+26,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-162955).webp,evidencias/04-hq-inicial/026-image(20261204-162955).webp
+27,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",VLAN y troncal Po1 DSW1-HQ,image(20261204-163103).webp,evidencias/04-hq-inicial/027-image(20261204-163103).webp
+28,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-164154).webp,evidencias/04-hq-inicial/028-image(20261204-164154).webp
+29,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",RSTP: puerto alternativo de ASW-A2,image(20261204-164203).webp,evidencias/04-hq-inicial/029-image(20261204-164203).webp
+30,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-164505).webp,evidencias/04-hq-inicial/030-image(20261204-164505).webp
+31,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-164515).webp,evidencias/04-hq-inicial/031-image(20261204-164515).webp
+32,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-165251).webp,evidencias/04-hq-inicial/032-image(20261204-165251).webp
+33,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",Asignación de raíz STP por VLAN,image(20261204-165306).webp,evidencias/04-hq-inicial/033-image(20261204-165306).webp
+34,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-165428).webp,evidencias/04-hq-inicial/034-image(20261204-165428).webp
+35,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",RSTP operativo en ASW-A1,image(20261204-165438).webp,evidencias/04-hq-inicial/035-image(20261204-165438).webp
+36,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-165612).webp,evidencias/04-hq-inicial/036-image(20261204-165612).webp
+37,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",Incidencia HSRP: IP virtual duplicada,image(20261204-175538).webp,evidencias/04-hq-inicial/037-image(20261204-175538).webp
+38,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",Prueba de conmutación: interrupción y recuperación ICMP,image(20261204-180229).webp,evidencias/04-hq-inicial/038-image(20261204-180229).webp
+39,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Topología de HQ, Santiago y La Romana",image(20261204-180728).png,evidencias/04-hq-inicial/039-image(20261204-180728).png
+40,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-184211).png,evidencias/04-hq-inicial/040-image(20261204-184211).png
+41,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP","Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",image(20261204-184238).webp,evidencias/04-hq-inicial/041-image(20261204-184238).webp
+42,"Configuración inicial HQ, CDP, VLAN, LACP, STP y HSRP",HSRP en proceso de recuperación,image(20261204-184950).png,evidencias/04-hq-inicial/042-image(20261204-184950).png
+43,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Reglas NAT de VirtualBox,image(20261206-193412).webp,evidencias/05-acceso-pnet/043-image(20261206-193412).webp
+44,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Puertos de reenvío del laboratorio,image(20261206-193430).webp,evidencias/05-acceso-pnet/044-image(20261206-193430).webp
+45,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,image(20261206-194008).webp,evidencias/05-acceso-pnet/045-image(20261206-194008).webp
+46,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,image(20261206-194017).webp,evidencias/05-acceso-pnet/046-image(20261206-194017).webp
+47,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Bridges e IP de administración de PNETLab,image(20261206-194244).png,evidencias/05-acceso-pnet/047-image(20261206-194244).png
+48,Acceso nativo a PNETLab mediante VirtualBox y PuTTY,Acceso a consola nativa con PuTTY,image(20261206-194423).webp,evidencias/05-acceso-pnet/048-image(20261206-194423).webp
+49,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Pruebas WAN iniciales HQ,image(20261206-213654).png,evidencias/06-wan-vpn-ospf/049-image(20261206-213654).png
+50,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Pruebas WAN iniciales STI,image(20261206-213809).png,evidencias/06-wan-vpn-ospf/050-image(20261206-213809).png
+51,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",R-ROM antes de configuración,image(20261206-213929).webp,evidencias/06-wan-vpn-ospf/051-image(20261206-213929).webp
+52,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ping a extremos de túnel HQ,image(20261206-214729).png,evidencias/06-wan-vpn-ospf/052-image(20261206-214729).png
+53,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ping túnel desde STI,image(20261206-214751).png,evidencias/06-wan-vpn-ospf/053-image(20261206-214751).png
+54,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ping túnel desde ROM,image(20261206-214816).png,evidencias/06-wan-vpn-ospf/054-image(20261206-214816).png
+55,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Interfaces de R-HQ y túneles up/up,image(20261206-214842).png,evidencias/06-wan-vpn-ospf/055-image(20261206-214842).png
+56,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",SA IKE y contadores IPsec,image(20261206-214913).png,evidencias/06-wan-vpn-ospf/056-image(20261206-214913).png
+57,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ","Ambos túneles: cifrado y descifrado, sin errores",image(20261206-215016).png,evidencias/06-wan-vpn-ospf/057-image(20261206-215016).png
+58,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Reachability HQ hacia routers y enlaces STI,image(20261206-215447).png,evidencias/06-wan-vpn-ospf/058-image(20261206-215447).png
+59,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Reachability STI hacia HQ y ROM,image(20261206-215522).png,evidencias/06-wan-vpn-ospf/059-image(20261206-215522).png
+60,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Reachability ROM hacia HQ y STI,image(20261206-215549).png,evidencias/06-wan-vpn-ospf/060-image(20261206-215549).png
+61,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Vecinos y rutas OSPF en ROM,image(20261206-215806).png,evidencias/06-wan-vpn-ospf/061-image(20261206-215806).png
+62,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Vecinos y rutas OSPF en HQ,image(20261206-215840).png,evidencias/06-wan-vpn-ospf/062-image(20261206-215840).png
+63,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Vecinos y rutas OSPF en STI,image(20261206-215919).png,evidencias/06-wan-vpn-ospf/063-image(20261206-215919).png
+64,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ruta por defecto DSW1-HQ,image(20261206-220129).png,evidencias/06-wan-vpn-ospf/064-image(20261206-220129).png
+65,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ruta por defecto DSW2-HQ,image(20261206-220155).png,evidencias/06-wan-vpn-ospf/065-image(20261206-220155).png
+66,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ruta por defecto DSW1-STI,image(20261206-220215).png,evidencias/06-wan-vpn-ospf/066-image(20261206-220215).png
+67,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Ruta por defecto DSW2-STI,image(20261206-220236).png,evidencias/06-wan-vpn-ospf/067-image(20261206-220236).png
+68,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Prueba fallida inicial de cliente HQ,image(20261206-220503).png,evidencias/06-wan-vpn-ospf/068-image(20261206-220503).png
+69,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Conectividad restablecida del cliente HQ,image(20261206-221013).png,evidencias/06-wan-vpn-ospf/069-image(20261206-221013).png
+70,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Cliente HQ hacia loopback ROM,image(20261206-221111).png,evidencias/06-wan-vpn-ospf/070-image(20261206-221111).png
+71,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Traducciones NAT en HQ,image(20261206-221207).png,evidencias/06-wan-vpn-ospf/071-image(20261206-221207).png
+72,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",ACL NAT-PAT y estadísticas HQ,image(20261206-221216).png,evidencias/06-wan-vpn-ospf/072-image(20261206-221216).png
+73,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Adyacencia HQ en EXSTART,image(20261206-221545).png,evidencias/06-wan-vpn-ospf/073-image(20261206-221545).png
+74,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Vecindades STI FULL,image(20261206-221608).png,evidencias/06-wan-vpn-ospf/074-image(20261206-221608).png
+75,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Vecindad ROM FULL,image(20261206-221624).png,evidencias/06-wan-vpn-ospf/075-image(20261206-221624).png
+76,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Fallo ping directo HQ-DSW2,image(20261206-221834).png,evidencias/06-wan-vpn-ospf/076-image(20261206-221834).png
+77,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Recuperación de ARP y OSPF en R-HQ,image(20261206-222710).png,evidencias/06-wan-vpn-ospf/077-image(20261206-222710).png
+78,"WAN, GRE/IPsec, OSPF, PAT y recuperación del enlace HQ",Recuperación de ping y vecindad DSW2-HQ,image(20261206-222753).png,evidencias/06-wan-vpn-ospf/078-image(20261206-222753).png
+79,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Subinterfaces y OSPF de R-ROM,image(20261206-223146).png,evidencias/07-romana/079-image(20261206-223146).png
+80,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Tabla OSPF de R-ROM,image(20261206-223205).png,evidencias/07-romana/080-image(20261206-223205).png
+81,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Conectividad local e intersede desde ROM-OFI,image(20261206-223453).png,evidencias/07-romana/081-image(20261206-223453).png
+82,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",DHCP de ROM-OFI y parámetros de concesión,image(20261206-223627).png,evidencias/07-romana/082-image(20261206-223627).png
+83,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Pools DHCP de ROM y ausencia de conflictos,image(20261206-223712).png,evidencias/07-romana/083-image(20261206-223712).png
+84,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Pruebas ROM-OFI tras asignación dinámica,image(20261206-223852).png,evidencias/07-romana/084-image(20261206-223852).png
+85,"Router-on-a-stick, LAN, DHCP y NAT de La Romana",Traducciones y estadísticas PAT de ROM,image(20261206-223934).png,evidencias/07-romana/085-image(20261206-223934).png
+86,"HSRP Tracking, conectividad y DHCP de Santiago",Tracking HSRP de DSW1-STI,image(20261206-225243).png,evidencias/08-santiago/086-image(20261206-225243).png
+87,"HSRP Tracking, conectividad y DHCP de Santiago",Conectividad local e intersede desde STI-CC,image(20261206-225436).png,evidencias/08-santiago/087-image(20261206-225436).png
+88,"HSRP Tracking, conectividad y DHCP de Santiago",Ping STI-CC al Internet simulado,image(20261206-225444).png,evidencias/08-santiago/088-image(20261206-225444).png
+89,"HSRP Tracking, conectividad y DHCP de Santiago",Traducciones PAT de STI y ACL,image(20261206-225634).png,evidencias/08-santiago/089-image(20261206-225634).png
+90,"HSRP Tracking, conectividad y DHCP de Santiago",Concesión DHCP STI-ADM,image(20261206-230420).png,evidencias/08-santiago/090-image(20261206-230420).png
+91,"HSRP Tracking, conectividad y DHCP de Santiago",Concesión DHCP STI-TI,image(20261206-230547).png,evidencias/08-santiago/091-image(20261206-230547).png
+92,"HSRP Tracking, conectividad y DHCP de Santiago",Concesiones activas DSW2-STI sin conflictos,image(20261206-230616).png,evidencias/08-santiago/092-image(20261206-230616).png
+93,"HSRP Tracking, conectividad y DHCP de Santiago",Pruebas STI-VEN durante respaldo DHCP,image(20261206-230756).png,evidencias/08-santiago/093-image(20261206-230756).png
+94,"HSRP Tracking, conectividad y DHCP de Santiago",Renovación STI-CC y comunicación con Ventas,image(20261206-230927).png,evidencias/08-santiago/094-image(20261206-230927).png
+95,Ampliación LAN HQ y corrección de la asignación de equipos,Estado inicial de multicapa HQ,image(20261206-231034).png,evidencias/09-hq-final/095-image(20261206-231034).png
+96,Ampliación LAN HQ y corrección de la asignación de equipos,Pruebas inter-VLAN HQ: detección de fallos,image(20261206-232508).png,evidencias/09-hq-final/096-image(20261206-232508).png
+97,Ampliación LAN HQ y corrección de la asignación de equipos,Continuación de pruebas HQ,image(20261206-232515).png,evidencias/09-hq-final/097-image(20261206-232515).png
+98,Ampliación LAN HQ y corrección de la asignación de equipos,Diagnóstico de cliente y gateways HQ,image(20261206-232822).png,evidencias/09-hq-final/098-image(20261206-232822).png
+99,Ampliación LAN HQ y corrección de la asignación de equipos,Cliente TIC: IP correcta para VLAN equivocada,image(20261206-232946).png,evidencias/09-hq-final/099-image(20261206-232946).png
+100,Ampliación LAN HQ y corrección de la asignación de equipos,Cliente OPS: fallo de gateway,image(20261206-233024).png,evidencias/09-hq-final/100-image(20261206-233024).png
+101,Ampliación LAN HQ y corrección de la asignación de equipos,Cliente RHH: fallo de gateway,image(20261206-233603).png,evidencias/09-hq-final/101-image(20261206-233603).png
+102,Ampliación LAN HQ y corrección de la asignación de equipos,Identificación de cliente por MAC,image(20261206-233636).png,evidencias/09-hq-final/102-image(20261206-233636).png
+103,Ampliación LAN HQ y corrección de la asignación de equipos,Mapa físico y nombres de clientes HQ,image(20261206-234024).webp,evidencias/09-hq-final/103-image(20261206-234024).webp
+104,Ampliación LAN HQ y corrección de la asignación de equipos,HQ-RH: gateway responde después de corrección,image(20261206-234129).png,evidencias/09-hq-final/104-image(20261206-234129).png
+105,Ampliación LAN HQ y corrección de la asignación de equipos,HQ-TI: gateway responde después de corrección,image(20261206-234217).png,evidencias/09-hq-final/105-image(20261206-234217).png
+106,Ampliación LAN HQ y corrección de la asignación de equipos,HQ-OPS: gateway responde después de corrección,image(20261206-234253).png,evidencias/09-hq-final/106-image(20261206-234253).png
